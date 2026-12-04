@@ -1,0 +1,54 @@
+.card {
+  display: flex;
+  gap: 18px;
+  padding: 18px 0 22px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.image {
+  width: 246px;
+  height: 180px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.title {
+  margin: 2px 0 14px;
+  font-size: 30px;
+  line-height: 40px;
+}
+
+.tags {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 16px;
+}
+
+.year {
+  padding: 2px 10px;
+  border-radius: 16px;
+  background: #142850;
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.tag {
+  color: #8695a4;
+  font-size: 20px;
+}
+
+.card p {
+  line-height: 24px;
+}
+
+@media (max-width: 900px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .image {
+    width: 100%;
+  }
+}
